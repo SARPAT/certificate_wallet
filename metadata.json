@@ -1,0 +1,5 @@
+{
+  "name": "CertWallet // Terminal",
+  "description": "A terminal-styled, matrix-themed certificate wallet. Upload, categorize, and organize your physical certificates with AI-powered data extraction.",
+  "requestFramePermissions": []
+}
