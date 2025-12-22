@@ -13,7 +13,7 @@ A futuristic, terminal-styled certificate wallet application built with React an
 
 - **Frontend**: React, TypeScript, Vite
 - **Styling**: Tailwind CSS, Custom CSS Animations
-- **AI Integration**: Google Gemini API (for intelligent certificate parsing)
+- **AI Integration**: Google Gemini API 
 
 ## Getting Started
 
